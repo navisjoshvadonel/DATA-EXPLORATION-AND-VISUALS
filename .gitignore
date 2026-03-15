@@ -1,0 +1,20 @@
+# Exclude large files (>100MB)
+Recording 2025-11-23 165904.mp4
+dev mini project final.pptx
+
+# Exclude system and environment folders
+env/
+bin/
+R-4.5.2/
+share/
+doc/
+man/
+assignment 2 py_files/
+
+# Exclude Python cache
+__pycache__/
+*.pyc
+
+# Exclude temporary and OS files
+.DS_Store
+Thumbs.db
